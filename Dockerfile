@@ -67,7 +67,7 @@ COPY --from=ghcr.io/luzifer-docker/kubectl:v1.37.3@sha256:25fc92b987b7b2ada75a6b
   /rootfs/usr/local/bin/
 
 # Install Forgejo-Runner binary from the OCI image
-COPY --from=code.forgejo.org/forgejo/runner:13.2.2@sha256:a8543a45fe62bebef0534d5c223cf485d3294e6dd2e42a82dbcbfd40c54a6a22 \
+COPY --from=code.forgejo.org/forgejo/runner:13.3.0@sha256:99467ac759767c1e47088d766dc452d70a64cd737b077e9a374cf97927c2f015 \
   /bin/forgejo-runner \
   /rootfs/usr/local/bin/
 
