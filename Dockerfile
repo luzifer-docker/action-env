@@ -17,7 +17,7 @@ RUN <<-EOF
 EOF
 
 
-FROM golang:1.27.4@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5 AS gobuilder
+FROM golang:1.27.5@sha256:69a66737734b5ce5a8fd0d5f4a6f2cfa052d4c5771d9617947b0603680551deb AS gobuilder
 
 ENV CGO_ENABLED=0 \
     GOBIN=/rootfs/usr/local/bin \
@@ -40,7 +40,7 @@ EOF
 
 FROM base AS builder
 
-ARG GOLANG_VERSION=1.27.4  # renovate: packageName=golang datasource=golang-version
+ARG GOLANG_VERSION=1.27.5  # renovate: packageName=golang datasource=golang-version
 ARG GOLANGCI_LINT_VERSION=2.15.0  # renovate: packageName=golangci/golangci-lint datasource=github-releases
 ARG GOYQ_VERSION=4.54.3  # renovate: packageName=mikefarah/yq datasource=github-releases
 ARG HELM_VERSION=4.3.3  # renovate: packageName=helm/helm datasource=github-releases
