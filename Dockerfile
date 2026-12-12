@@ -62,7 +62,7 @@ COPY --from=ghcr.io/luzifer-docker/pnpm:v11.29.0@sha256:4e5c519184be6cdf9056d91b
   /rootfs/
 
 # Install kubectl from the OCI image
-COPY --from=ghcr.io/luzifer-docker/kubectl:v1.37.3@sha256:25fc92b987b7b2ada75a6bd7ab654fdb0e27dfd753f3bb55e59dd41c8412f645 \
+COPY --from=ghcr.io/luzifer-docker/kubectl:v1.37.4@sha256:0c48bbedb58fdd07b43505a84ed2e562ef7391da65e05f5ba2cb4044740a6b7e \
   /usr/local/bin/kubectl \
   /rootfs/usr/local/bin/
 
