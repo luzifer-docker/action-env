@@ -26,7 +26,7 @@ jobs:
           username: luzifer
           password: ${{ secrets.GHCR_PASSWORD }}
 
-      - uses: luzifer/actions/docker-publish@207fd028b122b60f8218cbfff0cb7401d55f29a1 # develop
+      - uses: luzifer/actions/docker-publish@8bf84e064a902ac38ea74fb9148c1725e4583e9c # develop
         with:
           image: |
             git.luzifer.io/registry/action-env
