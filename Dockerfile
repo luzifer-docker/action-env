@@ -57,7 +57,7 @@ COPY --from=ghcr.io/astral-sh/uv:0.13.15@sha256:9e1afff0fa28872489c48436636abdb8
   /rootfs/usr/local/bin/
 
 # Install pnpm from the OCI image
-COPY --from=ghcr.io/luzifer-docker/pnpm:v11.29.0@sha256:4e5c519184be6cdf9056d91b87ceca366fdcf124d96c166a01ab8ddeebc17da9 \
+COPY --from=ghcr.io/luzifer-docker/pnpm:v11.29.1@sha256:084cdf8a1ca327f8db4a44b4cc69d9382c3d4b42539291699914fcb94657feab \
   / \
   /rootfs/
 
