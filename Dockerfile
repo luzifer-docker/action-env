@@ -45,7 +45,7 @@ ARG GOLANGCI_LINT_VERSION=2.16.0  # renovate: packageName=golangci/golangci-lint
 ARG GOYQ_VERSION=4.55.1  # renovate: packageName=mikefarah/yq datasource=github-releases
 ARG HELM_VERSION=4.3.3  # renovate: packageName=helm/helm datasource=github-releases
 ARG NODE_VERSION=26.15.0  # renovate: packageName=node datasource=node-version
-ARG ORAS_VERSION=1.4.0  # renovate: packageName=oras-project/oras datasource=github-releases
+ARG ORAS_VERSION=1.5.0  # renovate: packageName=oras-project/oras datasource=github-releases
 ARG SYFT_VERSION=1.57.2  # renovate: packageName=anchore/syft datasource=github-releases
 ARG VAULT_VERSION=2.2.2  # renovate: packageName=hashicorp/vault datasource=github-releases
 
