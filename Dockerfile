@@ -35,6 +35,7 @@ RUN <<-EOF
   }
 
   goinst git.luzifer.io/luzifer/runner-wrap@latest
+  goinst git.luzifer.io/luzifer/semver-from-commits@latest
 EOF
 
 
