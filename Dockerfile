@@ -48,7 +48,7 @@ ARG HELM_VERSION=4.3.3  # renovate: packageName=helm/helm datasource=github-rele
 ARG NODE_VERSION=26.15.1  # renovate: packageName=node datasource=node-version
 ARG ORAS_VERSION=1.5.0  # renovate: packageName=oras-project/oras datasource=github-releases
 ARG SYFT_VERSION=1.58.0  # renovate: packageName=anchore/syft datasource=github-releases
-ARG VAULT_VERSION=2.2.2  # renovate: packageName=hashicorp/vault datasource=github-releases
+ARG VAULT_VERSION=2.2.3  # renovate: packageName=hashicorp/vault datasource=github-releases
 
 SHELL ["/bin/bash", "-euxo", "pipefail", "-c"]
 
